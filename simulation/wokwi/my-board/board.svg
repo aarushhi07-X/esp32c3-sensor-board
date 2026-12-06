@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56mm" height="42mm" viewBox="0 0 56 42">
+<rect x="0" y="2" width="56" height="40" rx="0.8" fill="#127047" stroke="#0a4f32" stroke-width="0.3"/>
+<path d="M5 23.19 H2 V9 H2.5" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.39 11.9 H31 V30 H34" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.6 26.8 H28 V16" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 28.5 H47 V37" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 27 H47" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 29.5 H38 V35 H43" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.89 19.4 V22 H9.25 V25.75" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 31.5 H20 V34 H30 V31" fill="none" stroke="#1a8655" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="7.64" y="0.4" width="18" height="5.8" fill="#101826"/>
+<path d="M9 5.2 V1.6 H11 V5.2 H13 V1.6 H15 V5.2 H17 V1.6 H19 V5.2 H21 V1.6 H23 V4.4" fill="none" stroke="#c9a44a" stroke-width="0.35"/>
+<rect x="7.64" y="6.2" width="18" height="14.2" fill="#1c2420"/>
+<rect x="8.6" y="6.6" width="16.1" height="13.4" rx="0.4" fill="#b9bfc3"/>
+<text x="16.64" y="10.4" font-family="Arial,sans-serif" font-size="1.25" font-weight="bold" fill="#3c4542" text-anchor="middle">ESP32-C3-WROOM-02</text>
+<rect x="7.29" y="6.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="6.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="8.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="8.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="9.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="9.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="11.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="11.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="12.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="12.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="14.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="14.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="15.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="15.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="17.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="17.45" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="7.29" y="18.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="24.79" y="18.95" width="1.2" height="0.9" fill="#c9ced2"/>
+<rect x="14.75" y="12.4" width="3.5" height="3.5" fill="#c9ced2" opacity="0.9"/>
+<rect x="1.85" y="8.00" width="1.3" height="2" rx="0.15" fill="#a07a52"/>
+<rect x="1.85" y="8.00" width="1.3" height="0.55" fill="#c9ced2"/><rect x="1.85" y="9.45" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="1.7" y="7.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">C4</text>
+<rect x="4.35" y="8.00" width="1.3" height="2" rx="0.15" fill="#a07a52"/>
+<rect x="4.35" y="8.00" width="1.3" height="0.55" fill="#c9ced2"/><rect x="4.35" y="9.45" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="4.2" y="7.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">C3</text>
+<rect x="1.85" y="12.00" width="1.3" height="2" rx="0.15" fill="#a07a52"/>
+<rect x="1.85" y="12.00" width="1.3" height="0.55" fill="#c9ced2"/><rect x="1.85" y="13.45" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="0.9" y="15.1" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">C5</text>
+<rect x="4.35" y="12.00" width="1.3" height="2" rx="0.15" fill="#1b1f1d"/>
+<rect x="4.35" y="12.00" width="1.3" height="0.55" fill="#c9ced2"/><rect x="4.35" y="13.45" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="5.9" y="13.3" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R3</text>
+<rect x="4.35" y="16.50" width="1.3" height="2" rx="0.15" fill="#1b1f1d"/>
+<rect x="4.35" y="16.50" width="1.3" height="0.55" fill="#c9ced2"/><rect x="4.35" y="17.95" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="5.9" y="17.8" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R5</text>
+<rect x="27.35" y="8.00" width="1.3" height="2" rx="0.15" fill="#1b1f1d"/>
+<rect x="27.35" y="8.00" width="1.3" height="0.55" fill="#c9ced2"/><rect x="27.35" y="9.45" width="1.3" height="0.55" fill="#c9ced2"/>
+<text x="29" y="9.3" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R4</text>
+<rect x="29.63" y="26.15" width="2" height="1.3" rx="0.15" fill="#1b1f1d"/>
+<rect x="29.63" y="26.15" width="0.55" height="1.3" fill="#c9ced2"/><rect x="31.08" y="26.15" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="29.9" y="25.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R6</text>
+<rect x="29.63" y="29.15" width="2" height="1.3" rx="0.15" fill="#1b1f1d"/>
+<rect x="29.63" y="29.15" width="0.55" height="1.3" fill="#c9ced2"/><rect x="31.08" y="29.15" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="29.9" y="31.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R7</text>
+<rect x="40.00" y="28.85" width="2" height="1.3" rx="0.15" fill="#1b1f1d"/>
+<rect x="40.00" y="28.85" width="0.55" height="1.3" fill="#c9ced2"/><rect x="41.45" y="28.85" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="40.3" y="31.3" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R1</text>
+<rect x="43.00" y="26.35" width="2" height="1.3" rx="0.15" fill="#1b1f1d"/>
+<rect x="43.00" y="26.35" width="0.55" height="1.3" fill="#c9ced2"/><rect x="44.45" y="26.35" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="43.3" y="25.8" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">R2</text>
+<rect x="42.00" y="35.85" width="2" height="1.3" rx="0.15" fill="#a07a52"/>
+<rect x="42.00" y="35.85" width="0.55" height="1.3" fill="#c9ced2"/><rect x="43.45" y="35.85" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="42.3" y="35.1" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">C1</text>
+<rect x="51.50" y="35.85" width="2" height="1.3" rx="0.15" fill="#a07a52"/>
+<rect x="51.50" y="35.85" width="0.55" height="1.3" fill="#c9ced2"/><rect x="52.95" y="35.85" width="0.55" height="1.3" fill="#c9ced2"/>
+<text x="51.8" y="35.1" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">C2</text>
+<rect x="33.98" y="26.34" width="2" height="1.25" rx="0.15" fill="#e9e3d0"/>
+<text x="36.4" y="27.31" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">PWR</text>
+<rect x="33.98" y="29.38" width="2" height="1.25" rx="0.15" fill="#e9e3d0"/>
+<text x="36.4" y="30.35" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">STATUS</text>
+<rect x="46.7" y="35.6" width="1.6" height="2.9" rx="0.15" fill="#1b1f1d"/>
+<rect x="46.1" y="35.75" width="0.6" height="0.4" fill="#c9ced2"/>
+<rect x="46.1" y="36.85" width="0.6" height="0.4" fill="#c9ced2"/>
+<rect x="46.1" y="37.95" width="0.6" height="0.4" fill="#c9ced2"/>
+<rect x="48.3" y="35.75" width="0.6" height="0.4" fill="#c9ced2"/>
+<rect x="48.3" y="37.95" width="0.6" height="0.4" fill="#c9ced2"/>
+<text x="46.5" y="34.9" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">U1</text>
+<rect x="3.73" y="21.92" width="2.54" height="10.16" rx="0.2" fill="#151816"/>
+<circle cx="5" cy="23.19" r="0.85" fill="#c9ced2"/><circle cx="5" cy="23.19" r="0.5" fill="#151816"/>
+<circle cx="5" cy="25.73" r="0.85" fill="#c9ced2"/><circle cx="5" cy="25.73" r="0.5" fill="#151816"/>
+<circle cx="5" cy="28.27" r="0.85" fill="#c9ced2"/><circle cx="5" cy="28.27" r="0.5" fill="#151816"/>
+<circle cx="5" cy="30.81" r="0.85" fill="#c9ced2"/><circle cx="5" cy="30.81" r="0.5" fill="#151816"/>
+<text x="3.7" y="21.4" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">J2 SHT31</text>
+<rect x="9.50" y="25" width="6" height="6" rx="0.3" fill="#191c1a"/>
+<circle cx="9.25" cy="25.75" r="0.75" fill="#c9ced2"/>
+<circle cx="9.25" cy="30.25" r="0.75" fill="#c9ced2"/>
+<circle cx="15.75" cy="25.75" r="0.75" fill="#c9ced2"/>
+<circle cx="15.75" cy="30.25" r="0.75" fill="#c9ced2"/>
+<circle cx="12.5" cy="28" r="1.75" fill="#2a2e2c" stroke="#555" stroke-width="0.15"/>
+<text x="12.5" y="32.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6" text-anchor="middle">RESET</text>
+<rect x="19.50" y="25" width="6" height="6" rx="0.3" fill="#191c1a"/>
+<circle cx="19.25" cy="25.75" r="0.75" fill="#c9ced2"/>
+<circle cx="19.25" cy="30.25" r="0.75" fill="#c9ced2"/>
+<circle cx="25.75" cy="25.75" r="0.75" fill="#c9ced2"/>
+<circle cx="25.75" cy="30.25" r="0.75" fill="#c9ced2"/>
+<circle cx="22.5" cy="28" r="1.75" fill="#2a2e2c" stroke="#555" stroke-width="0.15"/>
+<text x="22.5" y="32.6" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6" text-anchor="middle">BOOT</text>
+<rect x="48.4" y="24.1" width="8.1" height="8.9" rx="0.5" fill="#9ea5a9" stroke="#7d8488" stroke-width="0.2"/>
+<rect x="49.1" y="24.9" width="6.6" height="7.3" rx="0.4" fill="#b8bec2"/>
+<text x="50" y="23.5" font-family="Arial,sans-serif" font-size="0.9" fill="#f4f1e6">J1 USB-C</text>
+<text x="1.5" y="40.8" font-family="Arial,sans-serif" font-size="1.1" font-weight="bold" fill="#f4f1e6">ESP32-C3 Sensor v1.0</text>
+</svg>

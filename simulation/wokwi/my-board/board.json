@@ -1,0 +1,26 @@
+{
+  "name": "ESP32-C3 Sensor Board v1.0",
+  "version": 1,
+  "description": "Custom 56 x 40 mm ESP32-C3-WROOM-02 board with SHT31 header, power LED, status LED on GPIO3 and BOOT button on GPIO9. Pin positions taken from the KiCad placement file.",
+  "author": "ESP32-C3 sensor board project",
+  "mcu": "esp32-c3",
+  "fqbn": "esp32:esp32:esp32c3",
+  "width": 56,
+  "height": 42,
+  "pins": {
+    "3V3.1": { "x": 5, "y": 23.19, "target": "power(3.3)" },
+    "GND.1": { "x": 5, "y": 25.73, "target": "GND" },
+    "4": { "x": 5, "y": 28.27, "target": "GPIO4" },
+    "5": { "x": 5, "y": 30.81, "target": "GPIO5" },
+    "GND.2": { "x": 19.25, "y": 25.75, "target": "GND" },
+    "9": { "x": 19.25, "y": 30.25, "target": "GPIO9" },
+    "3": { "x": 25.39, "y": 11.9, "target": "GPIO3" },
+    "GND.3": { "x": 7.89, "y": 19.4, "target": "GND" },
+    "TX": { "x": 25.39, "y": 16.4, "target": "GPIO21" },
+    "RX": { "x": 25.39, "y": 17.9, "target": "GPIO20" }
+  },
+  "leds": [
+    { "id": "d1", "x": 34.98, "y": 26.96, "type": "0603", "color": "red", "pins": { "A": "3V3.1", "C": "GND.1" } },
+    { "id": "d2", "x": 34.98, "y": 30.0, "type": "0603", "color": "green", "pins": { "A": "3", "C": "GND.1" } }
+  ]
+}

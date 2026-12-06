@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "ESP32-C3 sensor board project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-c3-devkitm-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-sht31", "id": "sht1", "top": 40, "left": -180, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "boot", "top": 200, "left": -180, "attrs": { "color": "black", "label": "BOOT (SW2)" } },
+    { "type": "wokwi-resistor", "id": "r7", "top": 80, "left": 160, "attrs": { "value": "330" } },
+    { "type": "wokwi-led", "id": "d2", "top": 20, "left": 240, "attrs": { "color": "green", "label": "STATUS" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "sht1:VCC", "esp:3V3.1", "red", [] ],
+    [ "sht1:GND", "esp:GND.1", "black", [] ],
+    [ "sht1:SCL", "esp:4", "gold", [] ],
+    [ "sht1:SDA", "esp:5", "blue", [] ],
+    [ "boot:1.r", "esp:9", "green", [] ],
+    [ "boot:2.r", "esp:GND.2", "black", [] ],
+    [ "esp:3", "r7:1", "green", [] ],
+    [ "r7:2", "d2:A", "green", [] ],
+    [ "d2:C", "esp:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}

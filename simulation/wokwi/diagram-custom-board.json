@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "ESP32-C3 sensor board project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-custom-board", "id": "board", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-sht31", "id": "sht1", "top": 60, "left": -170, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "boot", "top": 200, "left": -170, "attrs": { "color": "black", "label": "BOOT (SW2)" } }
+  ],
+  "connections": [
+    [ "board:TX", "$serialMonitor:RX", "", [] ],
+    [ "board:RX", "$serialMonitor:TX", "", [] ],
+    [ "sht1:VCC", "board:3V3.1", "red", [] ],
+    [ "sht1:GND", "board:GND.1", "black", [] ],
+    [ "sht1:SCL", "board:4", "gold", [] ],
+    [ "sht1:SDA", "board:5", "blue", [] ],
+    [ "boot:1.r", "board:9", "green", [] ],
+    [ "boot:2.r", "board:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
