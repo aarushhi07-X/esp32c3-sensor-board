@@ -1,6 +1,7 @@
 # ESP32-C3 Wi-Fi Temperature & Humidity Sensor Board
 
 A small USB-C powered board that reads temperature and humidity from an SHT31 sensor and reports it over Wi-Fi. Designed from scratch in KiCad 10 as a second-year ECE project: schematic, two-layer PCB layout, manufacturing files, firmware, and a working simulation of the firmware on an emulated ESP32-C3.
+**Live simulation:** [wokwi.com/projects/482629762518115329](https://wokwi.com/projects/482629762518115329)
 
 ![3D render of the board](docs/images/render-3d.png)
 
@@ -124,6 +125,7 @@ Behaviour: a reading every 3 s (BOOT toggles 1 s), a short blink of D2 per readi
 ## Simulation
 
 The same firmware runs on an emulated ESP32-C3 in [Wokwi](https://wokwi.com), with an SHT31 model whose temperature and humidity you set with sliders.
+[Try it live on Wokwi](https://wokwi.com/projects/482629762518115329): press play, then click the SHT31 to change the readings.
 
 ![Custom board drawing for Wokwi](docs/images/wokwi-custom-board.png)
 
